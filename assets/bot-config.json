@@ -1,0 +1,311 @@
+{
+ "character": {
+  "name": "Poppy",
+  "role": "California bathroom guide",
+  "greeting": "Hi, I'm Poppy. I help California families with walk-in tubs, low-entry showers, CSLB licensing, Medi-Cal questions and more. What would you like to know?",
+  "bubble": "Hi, I'm Poppy. Planning a California bathroom change?",
+  "colors": {
+   "skin": "#e0b48f",
+   "hair": "#c2652f",
+   "outfit": "#073d4b",
+   "accent": "#f2a33a"
+  },
+  "hairStyle": "curly",
+  "accessory": "glasses",
+  "faceShape": "round"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/contact/",
+ "quickReplies": [
+  "Do you install in my part of California?",
+  "Does Medi-Cal help?",
+  "How do I check a CSLB license?",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Does Medi-Cal help?",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "priority": 1,
+   "patterns": [
+    "do you install in california",
+    "do you install in my part of california",
+    "los angeles san diego install",
+    "bay area install",
+    "central valley install",
+    "do you serve my county",
+    "do you install in fresno",
+    "do you install in my city",
+    "do you come to my town in california",
+    "install in san jose or oakland",
+    "do you install in los angeles",
+    "do you install in sacramento",
+    "do you install in san diego"
+   ],
+   "answer": "Yes. We install across California with factory-certified installers, from San Diego to Sacramento, or we can ship supply-only to your own licensed contractor. See our <a href=\"/service-areas/\">California service areas</a>, or share your ZIP at {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?",
+    "Supply-only delivery?"
+   ]
+  },
+  {
+   "id": "medi-cal",
+   "patterns": [
+    "does medi-cal help",
+    "medi cal walk in tub",
+    "medi-cal home modification",
+    "medicaid california bathroom",
+    "cal aim",
+    "does medi-cal pay",
+    "will medi-cal pay for a walk in tub",
+    "medi-cal pay"
+   ],
+   "answer": "Some Medi-Cal routes may help with home modifications for members who qualify. Our <a href=\"/medi-cal-home-modifications/\">Medi-Cal home modifications guide</a> explains them, with a county plan lookup.",
+   "followups": [
+    "Other ways to pay?",
+    "Area Agency on Aging?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "ihss",
+   "patterns": [
+    "ihss",
+    "in home supportive services",
+    "paid caregiver california",
+    "help with bathing at home california"
+   ],
+   "answer": "In-Home Supportive Services may pay for in-home help with bathing for people who qualify. Your county social services office handles applications. Our <a href=\"/caregiver-guide/\">caregiver guide</a> has more.",
+   "followups": [
+    "Does Medi-Cal help?",
+    "Caregiver tips?"
+   ]
+  },
+  {
+   "id": "paying-ca",
+   "patterns": [
+    "other ways to pay",
+    "help paying california",
+    "financing a walk in tub california",
+    "grants california"
+   ],
+   "answer": "Our <a href=\"/paying-for-a-walk-in-tub/\">paying for a walk-in tub in California</a> guide covers Medicare limits, Medi-Cal routes, VA grants and IRS medical-expense rules, with sources.",
+   "followups": [
+    "Does Medi-Cal help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "property-tax",
+   "patterns": [
+    "property tax",
+    "will it raise my taxes",
+    "boe-63",
+    "reassessment",
+    "assessor"
+   ],
+   "answer": "California has a way to keep qualifying accessibility work off the assessment. Read <a href=\"/walk-in-tub-property-tax-california/\">will a walk-in tub raise property taxes?</a>",
+   "followups": [
+    "Other ways to pay?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "cslb",
+   "patterns": [
+    "how do i check a cslb license",
+    "cslb",
+    "contractor license california",
+    "licensed contractor",
+    "handyman install tub"
+   ],
+   "answer": "Almost every tub or shower install in California needs a CSLB-licensed contractor. Our <a href=\"/hire-a-licensed-contractor/\">CSLB contractor check</a> shows the lookup, the down payment limit and the senior cancel right.",
+   "followups": [
+    "Do I need a permit?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "permits-ca",
+   "patterns": [
+    "do i need a permit",
+    "permit for walk in tub california",
+    "building permit bathroom",
+    "inspection"
+   ],
+   "answer": "Many tub and shower jobs need a permit, especially if plumbing or electrical changes. Our <a href=\"/installation-process/\">installation process page</a> explains permits and inspections in California.",
+   "followups": [
+    "How do I check a CSLB license?",
+    "Older home?"
+   ]
+  },
+  {
+   "id": "older-home",
+   "patterns": [
+    "older home",
+    "old house",
+    "1950s house",
+    "water heater strapping",
+    "earthquake strap",
+    "craftsman bungalow"
+   ],
+   "answer": "Older California homes bring a few known issues, like earthquake strapping on water heaters and water-saving fixture rules. See <a href=\"/older-california-homes/\">walk-in tubs in older California homes</a>.",
+   "followups": [
+    "Do I need a permit?",
+    "Water heater size?"
+   ]
+  },
+  {
+   "id": "adu",
+   "patterns": [
+    "adu",
+    "granny flat",
+    "jadu",
+    "backyard cottage for my mom",
+    "garage conversion",
+    "parent moving in"
+   ],
+   "answer": "Building an ADU or JADU for a parent? Plan the bathroom first. Our <a href=\"/adu-bathroom-for-aging-parent-california/\">ADU bathroom guide</a> covers California's state rules and what to put on the plans.",
+   "followups": [
+    "Roll-in shower?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "mobilehome",
+   "patterns": [
+    "mobile home",
+    "mobilehome park",
+    "manufactured home",
+    "hcd permit",
+    "trailer park"
+   ],
+   "answer": "Walk-in tubs and low-entry showers can often go into California mobilehomes, but permits usually come from HCD or the park's local agency, and the floor needs checking. Read <a href=\"/mobile-home-walk-in-tub-california/\">walk-in tubs in California mobile homes</a>.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "condo-hoa-ca",
+   "patterns": [
+    "condo",
+    "hoa approval",
+    "laguna woods",
+    "senior community rules",
+    "association approval"
+   ],
+   "answer": "Many California associations need written approval before bathroom changes. Our <a href=\"/older-california-homes/\">older homes guide</a> covers condos, HOAs and parks, and the <a href=\"/faq/\">FAQ</a> covers renters.",
+   "followups": [
+    "Do I need a permit?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "aaa-ca",
+   "patterns": [
+    "area agency on aging",
+    "aaa california",
+    "local aging help",
+    "department of aging california"
+   ],
+   "answer": "California has Area Agencies on Aging across the state. Our <a href=\"/california-aging-resources/\">California aging resources page</a> lists them by region, or call the <a href=\"https://eldercare.acl.gov/\">Eldercare Locator</a> at 1-800-677-1116.",
+   "followups": [
+    "Does Medi-Cal help?",
+    "IHSS?"
+   ]
+  },
+  {
+   "id": "measure-ca",
+   "patterns": [
+    "will it fit",
+    "measure my bathroom",
+    "tub size",
+    "how big is a walk in tub",
+    "doorway width"
+   ],
+   "answer": "Our <a href=\"/measure-your-bathroom/\">California fit check and measuring guide</a> walks you through the tub space, the doors and the path into the house.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "features-ca",
+   "patterns": [
+    "features",
+    "heated seat",
+    "fast drain",
+    "what features matter",
+    "anti scald"
+   ],
+   "answer": "Doors, seat height, drain speed and anti-scald valves matter most day to day. See <a href=\"/walk-in-tub-features/\">walk-in tub features explained</a>. Jets may help some people relax; ask your doctor.",
+   "followups": [
+    "Door types?",
+    "Fill and drain wait?"
+   ]
+  },
+  {
+   "id": "cost-ca",
+   "patterns": [
+    "what does it cost in california",
+    "walk in tub price california",
+    "how much installed california",
+    "cost guide"
+   ],
+   "answer": "Every bathroom is different, so we give a free written quote. Our <a href=\"/walk-in-tub-cost-california/\">California cost guide</a> explains what changes the number. Call {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?",
+    "Other ways to pay?"
+   ]
+  },
+  {
+   "id": "fall-prevention-ca",
+   "patterns": [
+    "prevent falls bathroom",
+    "fall prevention",
+    "make the bathroom easier",
+    "grab bars first"
+   ],
+   "answer": "No bathroom can be made perfectly safe, but a few changes can help reduce fall risk. Read our <a href=\"/bathroom-fall-prevention/\">bathroom fall prevention guide</a>, and talk with your doctor or an occupational therapist.",
+   "followups": [
+    "Grab bars?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "caregiver-ca",
+   "patterns": [
+    "helping my mom bathe",
+    "caregiver",
+    "bathing my dad",
+    "caregiver tips"
+   ],
+   "answer": "Our <a href=\"/caregiver-guide/\">caregiver guide</a> covers setting up the room, helping with a tub or shower, and protecting your own back.",
+   "followups": [
+    "IHSS?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "tub-shower-ca",
+   "patterns": [
+    "walk in tub or shower",
+    "tub or shower conversion",
+    "which is better tub or shower",
+    "shower conversion california"
+   ],
+   "answer": "It depends on how the person moves and how they like to bathe. Compare options in our <a href=\"/tub-vs-shower-options/\">tub or shower guide for California homes</a>.",
+   "followups": [
+    "Roll-in shower?",
+    "How do quotes work?"
+   ]
+  }
+ ]
+}

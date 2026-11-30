@@ -40,4 +40,16 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+# AI search and assistant crawlers are welcome
+User-agent: Googlebot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+
 Sitemap: https://walkintubscalifornia.com/sitemap.xml
