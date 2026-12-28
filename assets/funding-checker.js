@@ -108,7 +108,7 @@
       ask.push(card('ask', 'Multipurpose Senior Services Program (MSSP)', '<p>Care management for older Medi-Cal members who are certifiable for nursing-facility care. CDA lists minor home repair among its services. It is not a remodel fund, but a care manager can coordinate the other routes.</p>'));
     }
     if (onMedi && risk !== 'no') {
-      ask.push(card('ask', 'In-Home Supportive Services (IHSS)', '<p>IHSS does not pay for remodeling, but a county social worker can authorize paid in-home help based on what the person cannot safely do alone. Apply through your county IHSS office.</p>'));
+      ask.push(card('ask', 'In-Home Supportive Services (IHSS)', '<p>IHSS does not pay for remodeling, but a county social worker can authorize paid in-home help based on what the person cannot do alone without risk. Apply through your county IHSS office.</p>'));
     }
 
     // 5. Area Agency on Aging / Dignity at Home
@@ -121,7 +121,7 @@
     // 6. Medicare
     if (onMedicare) {
       if (ma === 'yes' || ma === 'unsure') {
-        ask.push(card('ask', 'Medicare Advantage extra benefits', '<p>Some Medicare Advantage plans offer bathroom safety items or allowances. Call the number on your card and ask about the exact item. Free, unbiased help: HICAP at <a href="tel:18004340222">1-800-434-0222</a>.</p>'));
+        ask.push(card('ask', 'Medicare Advantage extra benefits', '<p>Some Medicare Advantage plans offer bathroom items or allowances. Call the number on your card and ask about the exact item. Free, unbiased help: HICAP at <a href="tel:18004340222">1-800-434-0222</a>.</p>'));
       } else {
         no.push(card('no', 'Original Medicare', '<p>Original Medicare generally does not pay for walk-in tubs or bathroom remodels. HICAP (<a href="tel:18004340222">1-800-434-0222</a>) can help you compare plans at open enrollment.</p>'));
       }
